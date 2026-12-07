@@ -6,12 +6,12 @@ Je crée des outils web simples pour résoudre des problèmes concrets de mon tr
 
 ## Projets
 
-| Projet | Description | Technologies |
-|---|---|---|
-| [Outil de gestion des pauses](https://github.com/mohamed-idris-djebiri/gestion-pauses) | Répartition des pauses des conseillers selon les heures de forte affluence. Utilisé par les superviseurs. | HTML, CSS, JavaScript |
-| [Comparateur de plannings Excel](https://github.com/mohamed-idris-djebiri/comparateur-planning-excel) | Compare deux plannings Excel et affiche chaque modification. | HTML, JavaScript, SheetJS |
-| [AutoLoc](https://github.com/mohamed-idris-djebiri/autoloc) | Gestion d'une agence de location de véhicules : flotte, clients, réservations, contrats. | HTML, CSS, JavaScript, SQLite |
-| [Minuit Chic](https://minuitchic.github.io) | Site web d'un projet de mode, avec un espace administrateur pour ajouter des photos mises à jour en temps réel. | HTML, CSS, JavaScript, Firebase | |
+| Projet | Description | Technologies | Démo |
+|---|---|---|---|
+| [Outil de gestion des pauses](https://github.com/mohamed-idris-djebiri/gestion-pauses) | Répartition des pauses des conseillers selon les heures de forte affluence. Utilisé par les superviseurs. | HTML, CSS, JavaScript | [Voir](https://mohamed-idris-djebiri.github.io/gestion-pauses/) |
+| [Comparateur de plannings Excel](https://github.com/mohamed-idris-djebiri/comparateur-planning-excel) | Compare deux plannings Excel et liste chaque modification avec son motif. | HTML, JavaScript, SheetJS | [Voir](https://mohamed-idris-djebiri.github.io/comparateur-planning-excel/) |
+| [AutoLoc](https://github.com/mohamed-idris-djebiri/autoloc) | Gestion d'une agence de location de véhicules : flotte, clients, réservations, paiements. | Python (Flask), SQLite, JavaScript | Application locale |
+| [Minuit Chic](https://github.com/mohamed-idris-djebiri/minuit-chic) | Boutique de mode en ligne avec espace administrateur et commande par WhatsApp. | JavaScript, Firebase | [Voir](https://mohamed-idris-djebiri.github.io/minuit-chic/) |
 
 ## Compétences
 
