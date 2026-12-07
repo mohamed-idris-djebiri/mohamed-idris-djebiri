@@ -11,7 +11,7 @@ Je crée des outils web simples pour résoudre des problèmes concrets de mon tr
 | [Outil de gestion des pauses](https://github.com/mohamed-idris-djebiri/gestion-pauses) | Répartition des pauses des conseillers selon les heures de forte affluence. Utilisé par les superviseurs. | HTML, CSS, JavaScript |
 | [Comparateur de plannings Excel](https://github.com/mohamed-idris-djebiri/comparateur-planning-excel) | Compare deux plannings Excel et affiche chaque modification. | HTML, JavaScript, SheetJS |
 | [AutoLoc](https://github.com/mohamed-idris-djebiri/autoloc) | Gestion d'une agence de location de véhicules : flotte, clients, réservations, contrats. | HTML, CSS, JavaScript, SQLite |
-| [Minuit Chic](https://minuitchic.github.io) | Site web d'un projet de mode. | HTML, CSS , BDD |
+| | [Minuit Chic](https://minuitchic.github.io) | Site web d'un projet de mode, avec un espace administrateur pour ajouter des photos mises à jour en temps réel. | HTML, CSS, JavaScript, Firebase | |
 
 ## Compétences
 
