@@ -1,4 +1,4 @@
-# mohamed-idris-djebiri.GitHub# Mohamed-Idris Djebiri
+# Mohamed-Idris Djebiri
 
 Étudiant en troisième année de licence en informatique à l'IFAG (Alger) et conseiller clientèle dans le centre d'appels de Djezzy depuis 2024.
 
